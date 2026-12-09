@@ -1,7 +1,7 @@
 url: https://api.datalake.sante.service.ec.europa.eu/sante/pesticides/pesticide-residues?format=json&pesticide_residue_lg=EN&api-version=v3.0
 status: up
 code: 200
-responseTime: 730
-lastUpdated: 2026-12-08T07:57:32.657Z
+responseTime: 553
+lastUpdated: 2026-12-09T07:18:51.774Z
 startTime: 2026-10-13T08:33:04.995Z
 generator: Upptime <https://github.com/upptime/upptime>
