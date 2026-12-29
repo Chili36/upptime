@@ -1,7 +1,7 @@
 url: https://api.datalake.sante.service.ec.europa.eu/sante/pesticides/active-substances?format=json&api-version=v3.0
 status: up
 code: 200
-responseTime: 1045
-lastUpdated: 2026-12-28T02:30:24.802Z
+responseTime: 706
+lastUpdated: 2026-12-29T04:29:42.603Z
 startTime: 2026-10-13T08:33:06.220Z
 generator: Upptime <https://github.com/upptime/upptime>
